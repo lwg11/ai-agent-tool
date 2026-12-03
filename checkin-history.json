@@ -2079,5 +2079,22 @@
     ],
     "id": "2026-12-03T05:44:59.289Z-6frz",
     "trigger": "workflow_dispatch"
+  },
+  {
+    "date": "2026-12-03",
+    "bjTime": "15:58:40",
+    "runAt": "2026-12-03T07:58:40.986Z",
+    "allOk": false,
+    "tools": [
+      {
+        "key": "juejin",
+        "label": "掘金签到(浏览器)",
+        "ok": false,
+        "message": "[juejin-browser] ❌ 失败: 未找到签到按钮（页面结构可能变化），附失败截图 failure.debug.png",
+        "screenshot": "2026-12-03-juejin.png"
+      }
+    ],
+    "id": "2026-12-03T07:58:40.986Z-0cnb",
+    "trigger": "workflow_dispatch"
   }
 ]
