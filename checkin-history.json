@@ -2098,5 +2098,22 @@
     ],
     "id": "2026-12-03T21:38:21.780Z-mt6e",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-04",
+    "bjTime": "10:08:55",
+    "runAt": "2026-12-04T02:08:55.732Z",
+    "allOk": true,
+    "tools": [
+      {
+        "key": "juejin",
+        "label": "掘金签到(浏览器)",
+        "ok": true,
+        "message": "[juejin-draw] ✅ 单抽成功: 32矿石",
+        "prizes": "32矿石"
+      }
+    ],
+    "id": "2026-12-04T02:08:55.732Z-x9se",
+    "trigger": "workflow_dispatch"
   }
 ]
